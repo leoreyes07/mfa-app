@@ -13,13 +13,6 @@ class ClassState extends React.Component {
         };
     }
 
-    /*     UNSAFE_componentWillMount() {
-    
-        }
-        componentDidMount() {
-    
-        } */
-
     componentDidUpdate() {
         console.log("Update")
 
